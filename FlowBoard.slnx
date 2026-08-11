@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FlowBoard.Api/FlowBoard.Api.csproj" />
+    <Project Path="src/FlowBoard.Application/FlowBoard.Application.csproj" />
+    <Project Path="src/FlowBoard.Domain/FlowBoard.Domain.csproj" />
+    <Project Path="src/FlowBoard.Infrastructure/FlowBoard.Infrastructure.csproj" />
+    <Project Path="src/FlowBoard.SharedKernel/FlowBoard.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FlowBoard.ArchitectureTests/FlowBoard.ArchitectureTests.csproj" />
+    <Project Path="tests/FlowBoard.IntegrationTests/FlowBoard.IntegrationTests.csproj" />
+    <Project Path="tests/FlowBoard.UnitTests/FlowBoard.UnitTests.csproj" />
+  </Folder>
+</Solution>
